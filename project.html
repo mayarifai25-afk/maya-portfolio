@@ -99,13 +99,14 @@ const FLOWS={
  ]
 };
 const imgKey=String(d.img||"").toLowerCase();
+const coverCandidates=[...new Set([`images/${d.img}.jpg`,`images/${imgKey}.jpg`].filter(Boolean))];
 document.getElementById("page").innerHTML=`
 <a class="back" href="index.html#projects">← All projects</a>
 <div class="split">
   <div class="left">
     <figure class="browser">
       <div aria-hidden="true"><i></i><i></i><i></i></div>
-      <img src="images/${imgKey}.jpg" alt="${d.title} screenshot" decoding="async" loading="eager" onerror="this.parentElement.remove()">
+      <img id="cover" src="${coverCandidates[0]}" alt="${d.title} screenshot" decoding="async" loading="eager">
     </figure>
     ${d.live?`<div class="actions"><a class="btn primary" href="${d.live}" target="_blank" rel="noopener">Visit live site ↗</a></div>`:""}
   </div>
@@ -134,6 +135,14 @@ ${FLOWS[d.title]?`<section class="flow"><h2>How it works</h2><figure class="slid
   </figcaption>
 </figure></section>`:""}
 <div class="nextrow"><a class="btn primary" href="project.html?p=${nx}">Next →</a></div>`;
+
+const cover=document.getElementById("cover");
+let coverIdx=0;
+cover.onerror=()=>{
+  coverIdx+=1;
+  if(coverIdx<coverCandidates.length){cover.src=coverCandidates[coverIdx];}
+  else{cover.closest(".browser")?.remove();}
+};
 
 const steps=FLOWS[d.title];
 if(steps){
