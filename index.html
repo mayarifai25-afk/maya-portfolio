@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="style.css">
+
 <style>
 /* slight shrink only */
 .facts{border-top:1px solid var(--line)}
@@ -88,17 +89,13 @@ h2{font-size:clamp(1.75rem,3.2vw,2.3rem)}
   <figure class="portrait">
     <div class="frame"><img src="images/profile.jpg" alt="Portrait of Maya El Rifai" width="560" height="700"></div>
     <span class="ring" aria-hidden="true"></span>
+    <span class="fcard c1"><b>2</b>Internships</span>
+<span class="fcard c2"><b>6</b>Projects built</span>
+<span class="fcard c3"><b>4</b>Live websites</span>
   </figure>
 </section>
 
 <div class="marquee" id="marquee" aria-hidden="true"></div>
-
-<section class="wrap stats reveal" aria-label="At a glance">
-  <div class="stat"><b data-count="2">2</b><span>Internships</span></div>
-  <div class="stat"><b data-count="6">6</b><span>Projects built</span></div>
-  <div class="stat"><b data-count="4">4</b><span>Live websites</span></div>
-  <div class="stat"><b data-count="1">1</b><span>Team led</span></div>
-</section>
 
 <section class="wrap section" id="about">
   <div class="about-grid">
@@ -118,48 +115,50 @@ h2{font-size:clamp(1.75rem,3.2vw,2.3rem)}
 
 <section class="wrap section" id="experience">
   <h2 class="reveal">Experience</h2>
-  <ol class="timeline">
-    <li class="reveal">
-      <time>Nov – Dec 2026</time>
-      <div class="card">
-        <h3>Software Engineering Intern (Team Leader)</h3><p class="org">TechTalks · Remote</p>
-        <ul>
-          <li>Led the Ishtirak project team, coordinating tasks and guiding technical implementation.</li>
-          <li>Migrated the database from MySQL to PostgreSQL and replaced Prisma with Drizzle ORM.</li>
-          <li>Built an AI meter-reading feature with Gemini AI, plus a worker verification step to confirm readings.</li>
-        </ul>
-        <button class="btn sm" data-cert="0">View certificate<span class="arr">↗</span></button>
-      </div>
-    </li>
-    <li class="reveal">
-      <time>Aug – Nov 2026</time>
-      <div class="card">
-        <h3>Front-End and WordPress Developer Intern</h3><p class="org">InternGrub · Remote</p>
-        <ul>
-          <li>Developed client website interfaces and InternGrub's internal management system with HTML, CSS, and JavaScript.</li>
-          <li>Customized and updated WordPress sites; applied basic PHP for back-end tasks.</li>
-          <li>Implemented revisions and tested functionality and responsiveness.</li>
-        </ul>
-        <button class="btn sm" data-cert="1">View certificate<span class="arr">↗</span></button>
-      </div>
-    </li>
-    <li class="reveal">
-      <time>2026</time>
-      <div class="card">
-        <h3>B.S. in Computer Science</h3><p class="org">Lebanese International University (LIU)</p>
-      </div>
-    </li>
-  </ol>
+  
+      <ol class="timeline">
+  <li class="reveal">
+    <time>Nov – Dec 2026</time>
+    <div class="card">
+      <h3>Software Engineering Intern (Team Leader)</h3><p class="org">TechTalks · Remote</p>
+      <ul>
+        <li>Served as Team Leader on the Ishtirak project, coordinating team tasks, guiding technical implementation, and keeping milestones on schedule.</li>
+        <li>Built the home page, implemented secure login and registration, and delivered three role-based dashboards (Admin, Worker, and Customer).</li>
+        <li>Migrated the database from MySQL to PostgreSQL (Neon) and replaced Prisma with Drizzle ORM.</li>
+        <li>Implemented AI meter reading with Gemini AI, including a worker review step to verify and confirm readings before billing.</li>
+        <li>Collaborated with the team to resolve technical challenges, handle merge conflicts, and refine features through final deployment.</li>
+      </ul>
+      <button class="btn sm" data-cert="0">View certificate<span class="arr">↗</span></button>
+    </div>
+  </li>
+  <li class="reveal">
+    <time>Aug – Nov 2026</time>
+    <div class="card">
+      <h3>Front-End and WordPress Developer Intern</h3><p class="org">InternGrub · Remote</p>
+      <ul>
+        <li>Contributed to front-end and WordPress development across client websites and InternGrub's internal management system.</li>
+        <li>Developed and improved website interfaces using HTML, CSS, JavaScript, and responsive design techniques.</li>
+        <li>Supported WordPress website development, updates, and customization based on project requirements.</li>
+        <li>Applied basic PHP back-end development concepts to support web application functionality and system improvements.</li>
+        <li>Collaborated with the development team, implemented revisions, and performed functionality and responsiveness testing.</li>
+      </ul>
+      <button class="btn sm" data-cert="1">View certificate<span class="arr">↗</span></button>
+    </div>
+  </li>
+</ol>
 
-  <h2 class="reveal sub">Skills</h2>
-  <div class="skills reveal">
+  <div class="skills-split">
+  <div class="skills-side"><h2 class="reveal">Skills</h2></div>
+  <div class="skills">
     <div><h3>Front-end</h3><p>HTML5, CSS3, JavaScript, React, Next.js, Bootstrap, responsive design</p></div>
     <div><h3>Back-end</h3><p>Node.js, Express.js, Next.js (API routes), PHP, Drizzle ORM, JWT, RESTful APIs</p></div>
     <div><h3>CMS</h3><p>WordPress development and customization</p></div>
     <div><h3>Databases and deployment</h3><p>MySQL (TiDB Cloud), PostgreSQL (Neon), Vercel, Render</p></div>
     <div><h3>Tools</h3><p>Git, GitHub, Visual Studio Code, Eclipse</p></div>
-    <div><h3>Languages</h3><p>Arabic (native), English (conversational); Java, C++, SQL</p></div>
+    <div><h3>Programming languages</h3><p>Java, C++, SQL</p></div>
+    <div><h3>Languages</h3><p>Arabic (native), English (Professional Working Proficiency)</p></div>
   </div>
+</div>
 
   <h2 class="reveal sub">How I can help your team</h2>
   <div class="skills offer reveal">
@@ -230,5 +229,13 @@ h2{font-size:clamp(1.75rem,3.2vw,2.3rem)}
 <div class="toast" id="toast" role="status"></div>
 <script src="script.js"></script>
 <script src="projects.js"></script>
+<script>
+  const skillObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => e.target.classList.toggle("show", e.isIntersecting));
+  }, { rootMargin: "0px 0px -12% 0px" });
+
+  document.querySelectorAll(".skills-split .skills > div")
+    .forEach(row => skillObserver.observe(row));
+</script>
 </body>
 </html>
