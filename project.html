@@ -39,15 +39,15 @@ h1{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1.05;margin:.3rem 0 1rem;backg
 .flow{margin-top:4rem}
 .slide{position:relative;margin-top:1.5rem;border:1px solid rgba(255,255,255,.08);border-radius:22px;overflow:hidden;background:linear-gradient(145deg,#0d1714,#080f0d);display:grid;grid-template-columns:1.25fr 1fr;align-items:center;box-shadow:0 24px 70px -35px rgba(0,0,0,.75)}
 .slide-media{padding:1.25rem;background:rgba(255,255,255,.02);border-right:1px solid var(--line);overflow:hidden}
-.slide img,.slide .miss{width:100%;aspect-ratio:16/10;object-fit:contain;border-radius:12px;background:#060c0a;transition:opacity .55s var(--ease),transform .75s var(--ease)}
+.slide img,.slide .miss{width:100%;aspect-ratio:16/10;object-fit:contain;border-radius:12px;background:#060c0a;transition:opacity .32s var(--ease),transform .45s var(--ease)}
 .slide .miss{display:grid;place-items:center;color:var(--muted);padding:1rem;text-align:center;font-size:.92rem}
 .slide [hidden]{display:none}
-.slide figcaption{padding:1.75rem 2rem;display:flex;flex-direction:column;gap:.75rem;transition:opacity .5s var(--ease),transform .65s var(--ease)}
+.slide figcaption{padding:1.75rem 2rem;display:flex;flex-direction:column;gap:.75rem;transition:opacity .3s var(--ease),transform .4s var(--ease)}
 .step-count{font-size:.88rem;color:var(--muted);letter-spacing:.04em}
 .slide figcaption h3{font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.15;color:#ece6d8}
 .slide figcaption p{color:var(--muted);line-height:1.55}
 .slide-nav{display:flex;align-items:center;gap:.75rem;margin-top:.75rem}
-.slide button{position:relative;overflow:hidden;height:42px;padding:0 1.35rem;border-radius:999px;border:1px solid var(--accent);background:none;color:var(--accent);font-size:.95rem;font-weight:500;cursor:pointer;transition:background-color .4s var(--ease),color .4s var(--ease),transform .35s var(--ease),box-shadow .4s var(--ease)}
+.slide button{position:relative;overflow:hidden;height:42px;padding:0 1.35rem;border-radius:999px;border:1px solid var(--accent);background:none;color:var(--accent);font-size:.95rem;font-weight:500;cursor:pointer;transition:background-color .35s var(--ease),color .35s var(--ease),transform .3s var(--ease),box-shadow .35s var(--ease)}
 .slide button:hover{background:var(--accent);color:#13201b;transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(212,179,122,.65)}
 .slide button:active{transform:scale(.96)}
 
@@ -63,8 +63,8 @@ h1{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1.05;margin:.3rem 0 1rem;backg
   .slide{grid-template-columns:1fr;border-radius:18px;touch-action:pan-y}
   .slide-media{border-right:none;border-bottom:1px solid var(--line);padding:.8rem}
   .slide figcaption{padding:1.25rem 1.35rem 1.45rem;gap:.6rem}
-  .slide-media img,.slide-media .miss{transition:opacity .48s var(--ease),transform .68s var(--ease)}
-  .slide figcaption{transition:opacity .48s var(--ease),transform .62s var(--ease)}
+  .slide-media img,.slide-media .miss{transition:opacity .3s var(--ease),transform .42s var(--ease)}
+  .slide figcaption{transition:opacity .3s var(--ease),transform .4s var(--ease)}
   .is-leaving .slide-media img,.is-leaving .slide-media .miss{opacity:0;transform:translateY(calc(var(--dir,1) * -14px)) scale(.965)}
   .is-leaving figcaption{opacity:0;transform:translateY(calc(var(--dir,1) * 14px))}
 }
@@ -98,13 +98,14 @@ const FLOWS={
   ["Customer","Customer View","Consumption history, bills, and payment status (separate from admin/worker tools).","customer"]
  ]
 };
+const imgKey=String(d.img||"").toLowerCase();
 document.getElementById("page").innerHTML=`
 <a class="back" href="index.html#projects">← All projects</a>
 <div class="split">
   <div class="left">
     <figure class="browser">
       <div aria-hidden="true"><i></i><i></i><i></i></div>
-      <img src="images/${d.img}.jpg" alt="${d.title} screenshot" onerror="this.parentElement.remove()">
+      <img src="images/${imgKey}.jpg" alt="${d.title} screenshot" decoding="async" loading="eager" onerror="this.parentElement.remove()">
     </figure>
     ${d.live?`<div class="actions"><a class="btn primary" href="${d.live}" target="_blank" rel="noopener">Visit live site ↗</a></div>`:""}
   </div>
@@ -120,7 +121,7 @@ document.getElementById("page").innerHTML=`
 </div>
 ${FLOWS[d.title]?`<section class="flow"><h2>How it works</h2><figure class="slide" id="slide">
   <div class="slide-media">
-    <img id="pic" alt=""><div class="miss" id="miss" hidden></div>
+    <img id="pic" alt="" decoding="async" loading="eager"><div class="miss" id="miss" hidden></div>
   </div>
   <figcaption>
     <span class="step-count" id="cnt"></span>
@@ -138,11 +139,14 @@ const steps=FLOWS[d.title];
 if(steps){
   const slide=document.getElementById("slide"),pic=document.getElementById("pic"),miss=document.getElementById("miss");
   let now=0,busy=false,startX=0;
+  const getSrc=idx=>{
+    const suffix=steps[idx][3];
+    return `images/${imgKey}-${suffix||idx+1}.jpg`;
+  };
   const render=k=>{
     now=(k+steps.length)%steps.length;
-    const [tab,title,desc,suffix]=steps[now];
-   const imgKey = String(d.img || "").toLowerCase();
-const src = `images/${imgKey}-${suffix || now + 1}.jpg`;
+    const [tab,title,desc]=steps[now];
+    const src=getSrc(now);
     pic.hidden=false; miss.hidden=true;
     pic.src=src; pic.alt=title;
     miss.textContent="Add this screenshot: "+src;
@@ -161,7 +165,7 @@ const src = `images/${imgKey}-${suffix || now + 1}.jpg`;
         slide.classList.remove("is-leaving");
         busy=false;
       });
-    },240);
+    },140);
   };
   pic.onerror=()=>{pic.hidden=true;miss.hidden=false};
   document.getElementById("prev").onclick=()=>show(now-1,-1);
@@ -173,6 +177,11 @@ const src = `images/${imgKey}-${suffix || now + 1}.jpg`;
     if(Math.abs(dx)>45)show(now+(dx<0?1:-1),dx<0?1:-1);
   },{passive:true});
   render(0);
+  steps.forEach((_,idx)=>{
+    const pre=new Image();
+    pre.decoding="async";
+    pre.src=getSrc(idx);
+  });
 }
 </script>
 </body>
