@@ -1,36 +1,23 @@
-# Mouhammad Abdullah — Performance Marketing Manager Portfolio
 
-A single-page portfolio built for job applications: About, Specialties,
-Experience, Certifications, Tools, Track Record, Contact. Plain HTML/CSS/JS —
-no build step, so it works directly on GitHub Pages.
+# Maya El Rifai — Portfolio
 
-## Before you publish — one thing left
+Personal portfolio website showcasing my front-end, WordPress, and full-stack projects.
 
-- **Your photo** — add a file named exactly `profile.jpg` to this folder
-  (same folder as `index.html`). It's already wired into the header and hero
-  with a graceful "MA" initials fallback if the file is missing, so the site
-  looks fine either way — but a real photo is a big trust signal for
-  recruiters.
+## Links
+- **Live Site:** https://mayaelrifai.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/maya-el-rifai-60a701406
+- **GitHub:** https://github.com/mayarifai25-afk
+- **Resume:** `./cv.pdf`
 
-Everything else (contact info, experience, theme colors) is filled in with
-real content.
+## Featured Projects
+- **Ishtirak** — Utility management platform (Team Leader, Next.js, PostgreSQL, Drizzle ORM, Gemini AI).
+- **Tripto** — Full-stack travel & booking graduation project (React, Node.js, Express.js, MySQL).
+- **TastyBite** — Food/restaurant web project.
+- **Glow4LifeBeauty** — WordPress e-commerce website.
+- **Encoding Innovations** — Corporate website front-end contributions.
 
-## Publish it on GitHub Pages
+## Tech Stack
+HTML5, CSS3, JavaScript, React, Node.js, Express.js, PHP, MySQL, PostgreSQL, WordPress, Git.
 
-You've already got this set up and live — just repeat the same git commands
-whenever you update these files:
-
-```bash
-git add .
-git commit -m "Update portfolio"
-git push
-```
-
-GitHub Pages rebuilds automatically within a minute or two of every push.
-
-## Making the contact section actually receive messages
-
-This is a static site, so Contact currently just links out to `mailto:` /
-`tel:` / LinkedIn. For a working on-page form later, the simplest options are
-[Formspree](https://formspree.io) or [Getform](https://getform.io) — both
-work with a plain HTML `<form>` on the free tier, no backend required.
+## Local Preview
+Open `index.html` with Live Server in VS Code (or any local static server).

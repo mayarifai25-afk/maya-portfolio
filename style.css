@@ -377,19 +377,16 @@ h3{font:600 1.25rem/1.25 var(--serif)}
   .track,.portrait::before,.role,.btn.primary::before,.timeline time::before,.seal,.stats.in>.stat,.skills.in>div,.rows.in>.row{animation:none!important}
   .role{-webkit-text-fill-color:var(--accent);color:var(--accent);background:none}
 }
-/* l soura bi tool l ktebe */
 .proj,.proj:nth-child(even){align-items:stretch}
 .proj-media,.proj-media:has(img){aspect-ratio:auto;align-self:stretch;height:100%;min-height:260px}
 .proj-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center}
 
-/* shili l button li foo2 l soura */
 .proj-media::after{content:none!important}
 .proj-media > :not(img):not(picture){display:none!important}
 
 @media(max-width:860px){
   .proj-media,.proj-media:has(img){aspect-ratio:16/9;height:auto;min-height:0}
 }
-/* frame bi tool l ktebe, l soura bi noss */
 .proj-media,.proj-media:has(img){
   background:#15231f;
   border:1px solid var(--line);
@@ -402,10 +399,10 @@ h3{font:600 1.25rem/1.25 var(--serif)}
   height:calc(100% - 28px);
   object-fit:contain;
 }
-/* 3abbi l 3ard */
+
 #code .codebox{max-width:none;width:100%}
 
-/* harake ne3me */
+
 #code .mock{animation:float 6s ease-in-out infinite}
 #code .editor,#code .mock,#code .term{transition:border-color .5s,box-shadow .5s}
 #code .editor:hover,#code .mock:hover,#code .term:hover{
@@ -427,6 +424,7 @@ h3{font:600 1.25rem/1.25 var(--serif)}
     padding: .55rem 0;
   }
 }
+<<<<<<< HEAD
 @media (min-width:861px){
   .hero{padding-top:6rem;padding-bottom:3rem}
   .portrait{
@@ -610,3 +608,5 @@ body .proj-media{box-shadow:0 34px 60px -38px #000;border-color:rgba(212,179,122
     aspect-ratio:4/3;margin:0;border:1px solid var(--line);
   }
 }
+=======
+>>>>>>> 4cb277b792ff5555d71b3d39f0eb42dca0066419
