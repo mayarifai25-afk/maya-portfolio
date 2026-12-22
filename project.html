@@ -141,7 +141,8 @@ if(steps){
   const render=k=>{
     now=(k+steps.length)%steps.length;
     const [tab,title,desc,suffix]=steps[now];
-    const src=`images/${d.img}-${suffix||now+1}.jpg`;
+   const imgKey = String(d.img || "").toLowerCase();
+const src = `images/${imgKey}-${suffix || now + 1}.jpg`;
     pic.hidden=false; miss.hidden=true;
     pic.src=src; pic.alt=title;
     miss.textContent="Add this screenshot: "+src;
