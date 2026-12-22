@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maya El Rifai | Full-Stack & WordPress Developer</title>
+<meta name="description" content="Portfolio of Maya El Rifai, junior full-stack and WordPress developer from Akkar, Lebanon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css">
+<style>
+/* slight shrink only */
+.facts{border-top:1px solid var(--line)}
+.facts>div{display:grid;grid-template-columns:110px 1fr;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--accent)}
+button.btn{font:inherit;cursor:pointer}
+.btn:not(.sm){padding:.6rem 1.15rem;font-size:.92rem}
+html{font-size:95%}
+.section{padding-block:clamp(2.5rem,5vw,3.8rem)}
+h1{font-size:clamp(2.8rem,6.2vw,4.9rem)}
+h2{font-size:clamp(1.75rem,3.2vw,2.3rem)}
+.hero{padding-top:5.5rem}
+.portrait{width:min(100%,370px,calc((100svh - 9rem)*.8))}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.portrait{width:min(70%,280px)}}
+/* smaller code section, animations unchanged */
+#code{padding-block:1.8rem}
+#code h2{margin-bottom:.8rem}
+#code .codebox{max-width:100%;width:100%;margin-top:.9rem;gap:.8rem}
+#code .ed-bar{padding:.35rem .8rem}
+#code .ed-bar .btn{padding:.25rem .8rem;font-size:.8rem}
+#code .ed-body{padding:.5rem 0}
+#code .ed-code,#code .ed-gutter{font-size:.74rem;line-height:1.45}
+#code .ed-gutter{grid-auto-rows:1.45em}
+#code .ed-code{min-height:calc(var(--lines,17)*1.45em)}
+#code .ed-cap{padding:.3rem .8rem}
+#code .ed-side{gap:.8rem}
+#code .mock-bar{padding:.45rem .8rem}
+#code .mock-body{padding:.7rem;gap:.45rem}
+#code .m-nav{height:9px}
+#code .m-hero{height:52px}
+#code .m-card{height:36px}
+#code .term{padding:.7rem .9rem;font-size:.76rem}
+/* show the whole project screenshot */
+.proj-media:has(img){aspect-ratio:auto}
+.proj-media img{position:static;height:auto;object-fit:contain;transform:none!important}
+/* uniform project rows */
+#projects{max-width:1100px}
+.proj,.proj:nth-child(even){grid-template-columns:1fr 1fr;gap:2.8rem;padding-block:2rem}
+.proj:nth-child(even) .proj-media{order:0}
+.proj-media,.proj-media:has(img){aspect-ratio:2.2/1;background:#0a1210;border-radius:4px}
+.proj-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center}
+.proj-media,.proj-media:has(img){background:transparent;box-shadow:none}.proj-title{font-size:1.9rem;margin:.3rem 0 .8rem}
+.proj-desc{font-size:.98rem;margin-bottom:.8rem}
+.proj-meta{gap:.5rem;margin-bottom:.7rem;font-size:.95rem}
+.proj-stack{font-size:.85rem;margin-bottom:.9rem}
+@media(max-width:860px){.proj,.proj:nth-child(even){grid-template-columns:1fr;gap:1.2rem}}
+</style>
+</head>
+<body>
+<div class="curtain" id="curtain" aria-hidden="true"><div><span class="nm"><b>Maya El Rifai</b></span><small>Full-Stack &amp; WordPress Developer</small></div><i class="ln"></i></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i></div>
+<div class="aura" id="aura" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">Maya El Rifai</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#code">Code</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="role intro" style="--d:.1s">Junior Full-Stack &amp; WordPress Developer</p>
+    <h1>Maya El Rifai</h1>
+    <p class="bio intro" style="--d:.55s">I build responsive, user-friendly websites and full-stack apps. Computer Science graduate from LIU, with team leadership experience at TechTalks and client sites shipped in WordPress, React, and Next.js.</p>
+    <div class="actions intro" style="--d:.7s">
+      <a class="btn primary" href="cv.pdf" target="_blank" rel="noopener">View CV<span class="arr">→</span></a>
+      <a class="btn" href="cv.pdf" download>Download CV<span class="arr">↓</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/maya-el-rifai-60a701406/" target="_blank" rel="noopener">LinkedIn<span class="arr">↗</span></a>
+    </div>
+  </div>
+  <figure class="portrait">
+    <div class="frame"><img src="images/profile.jpg" alt="Portrait of Maya El Rifai" width="560" height="700"></div>
+    <span class="ring" aria-hidden="true"></span>
+  </figure>
+</section>
+
+<div class="marquee" id="marquee" aria-hidden="true"></div>
+
+<section class="wrap stats reveal" aria-label="At a glance">
+  <div class="stat"><b data-count="2">2</b><span>Internships</span></div>
+  <div class="stat"><b data-count="6">6</b><span>Projects built</span></div>
+  <div class="stat"><b data-count="4">4</b><span>Live websites</span></div>
+  <div class="stat"><b data-count="1">1</b><span>Team led</span></div>
+</section>
+
+<section class="wrap section" id="about">
+  <div class="about-grid">
+    <div>
+      <h2 class="reveal">About me</h2>
+      <p class="lead reveal">I’m Maya, a developer from Akkar, Lebanon. I graduated in Computer Science from LIU in 2026. I enjoy turning real needs into websites people can actually use, from WordPress client sites to Ishtirak, an app that uses AI to read electricity meters.</p>
+    </div>
+    <dl class="facts reveal">
+      <div><dt>Graduated</dt><dd>2026, B.S. Computer Science, LIU</dd></div>
+      <div><dt>Based in</dt><dd>Akkar, Lebanon</dd></div>
+      <div><dt>Recently</dt><dd>Team leader intern at TechTalks</dd></div>
+      <div><dt>Languages</dt><dd>Arabic (native), English (conversational)</dd></div>
+      <div><dt>Looking for</dt><dd>Junior full-stack, front-end or WordPress roles</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="wrap section" id="experience">
+  <h2 class="reveal">Experience</h2>
+  <ol class="timeline">
+    <li class="reveal">
+      <time>Nov – Dec 2026</time>
+      <div class="card">
+        <h3>Software Engineering Intern (Team Leader)</h3><p class="org">TechTalks · Remote</p>
+        <ul>
+          <li>Led the Ishtirak project team, coordinating tasks and guiding technical implementation.</li>
+          <li>Migrated the database from MySQL to PostgreSQL and replaced Prisma with Drizzle ORM.</li>
+          <li>Built an AI meter-reading feature with Gemini AI, plus a worker verification step to confirm readings.</li>
+        </ul>
+        <button class="btn sm" data-cert="0">View certificate<span class="arr">↗</span></button>
+      </div>
+    </li>
+    <li class="reveal">
+      <time>Aug – Nov 2026</time>
+      <div class="card">
+        <h3>Front-End and WordPress Developer Intern</h3><p class="org">InternGrub · Remote</p>
+        <ul>
+          <li>Developed client website interfaces and InternGrub's internal management system with HTML, CSS, and JavaScript.</li>
+          <li>Customized and updated WordPress sites; applied basic PHP for back-end tasks.</li>
+          <li>Implemented revisions and tested functionality and responsiveness.</li>
+        </ul>
+        <button class="btn sm" data-cert="1">View certificate<span class="arr">↗</span></button>
+      </div>
+    </li>
+    <li class="reveal">
+      <time>2026</time>
+      <div class="card">
+        <h3>B.S. in Computer Science</h3><p class="org">Lebanese International University (LIU)</p>
+      </div>
+    </li>
+  </ol>
+
+  <h2 class="reveal sub">Skills</h2>
+  <div class="skills reveal">
+    <div><h3>Front-end</h3><p>HTML5, CSS3, JavaScript, React, Next.js, Bootstrap, responsive design</p></div>
+    <div><h3>Back-end</h3><p>Node.js, Express.js, Next.js (API routes), PHP, Drizzle ORM, JWT, RESTful APIs</p></div>
+    <div><h3>CMS</h3><p>WordPress development and customization</p></div>
+    <div><h3>Databases and deployment</h3><p>MySQL (TiDB Cloud), PostgreSQL (Neon), Vercel, Render</p></div>
+    <div><h3>Tools</h3><p>Git, GitHub, Visual Studio Code, Eclipse</p></div>
+    <div><h3>Languages</h3><p>Arabic (native), English (conversational); Java, C++, SQL</p></div>
+  </div>
+
+  <h2 class="reveal sub">How I can help your team</h2>
+  <div class="skills offer reveal">
+    <div><h3>Client websites</h3><p>Responsive WordPress and front-end sites, from layout to launch, tested on every screen size.</p></div>
+    <div><h3>Full-stack apps</h3><p>React and Next.js front ends with Node, PostgreSQL or MySQL back ends, deployed and working.</p></div>
+    <div><h3>Teamwork and AI features</h3><p>Experience leading a project team and shipping AI-assisted features with Gemini.</p></div>
+  </div>
+</section>
+
+<div id="certs" hidden></div>
+
+<section class="wrap section" id="projects">
+  <p class="eyebrow reveal">Selected work</p>
+  <h2 class="reveal">Projects I’ve built</h2>
+  <p class="lead reveal">Tap a project to open its details.</p>
+  <div class="projects" id="grid"></div>
+</section>
+
+<section class="wrap section" id="code">
+  <p class="eyebrow reveal">Behind the scenes</p>
+  <h2 class="reveal">How I code</h2>
+  <p class="lead reveal">A short look at how I work: responsive, connected, deployed.</p>
+  <div class="codebox reveal" id="codebox">
+    <figure class="editor" aria-label="Animated code snippet about how Maya builds projects">
+      <div class="ed-bar"><span class="ed-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ed-tab">maya.js</span><button class="btn sm" id="replay" type="button">Replay<span class="arr">↻</span></button></div>
+      <div class="ed-body"><div class="ed-gutter" id="codeGutter" aria-hidden="true"></div><pre class="ed-code" id="codePre"></pre></div>
+      <figcaption class="ed-cap">Illustrative snippet</figcaption>
+    </figure>
+    <div class="ed-side">
+      <div class="mock" aria-hidden="true">
+        <div class="mock-bar"><u></u><u></u><u></u></div>
+        <div class="mock-body"><i class="m-nav" style="--n:0"></i><i class="m-hero" style="--n:1"></i><i class="m-card" style="--n:2"></i><i class="m-card" style="--n:3"></i><i class="m-card" style="--n:4"></i></div>
+      </div>
+      <ul class="term" aria-label="Build output">
+        <li class="cmd" style="--n:0">$ build("your next project")</li>
+        <li style="--n:1">Responsive layout ready</li>
+        <li style="--n:2">API connected</li>
+        <li style="--n:3">Deployed on Vercel</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section contact" id="contact">
+  <div class="c-head">
+    <h2 class="reveal">Let’s work together</h2>
+    <p class="lead reveal">Open to junior full-stack, front-end, and WordPress roles.</p>
+  </div>
+  <div class="rows reveal">
+    <div class="row"><span>Email</span><a class="ulink" href="mailto:Mayarifai25@gmail.com">Mayarifai25@gmail.com</a><button class="copy" data-copy="Mayarifai25@gmail.com" data-label="Email copied">Copy email</button></div>
+    <div class="row"><span>Phone</span><a class="ulink" href="tel:+96181259629">+961 81 259 629</a><a class="copy" href="https://wa.me/96181259629" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="row"><span>LinkedIn</span><a class="ulink" href="https://www.linkedin.com/in/maya-el-rifai-60a701406/" target="_blank" rel="noopener">in/maya-el-rifai-60a701406</a><button class="copy" data-copy="https://www.linkedin.com/in/maya-el-rifai-60a701406/" data-label="LinkedIn link copied">Copy link</button></div>
+    <div class="row"><span>GitHub</span><a class="ulink" href="https://github.com/mayarifai25-afk" target="_blank" rel="noopener">mayarifai25-afk</a><button class="copy" data-copy="https://github.com/mayarifai25-afk" data-label="GitHub link copied">Copy link</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot"><span>© <span id="yr"></span> Maya El Rifai · Akkar, Lebanon</span><a class="ulink" href="#top">Back to top ↑</a></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="m-box">
+    <button class="m-close" id="m-close" aria-label="Close">×</button>
+    <div class="m-img" id="m-img"></div>
+    <h3 id="m-title"></h3><p id="m-desc"></p><ul id="m-list"></ul><p class="stack" id="m-stack"></p>
+    <div class="actions" id="m-links"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+<script src="projects.js"></script>
+</body>
+</html>
