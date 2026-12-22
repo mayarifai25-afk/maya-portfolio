@@ -4,7 +4,7 @@
 Personal portfolio website showcasing my front-end, WordPress, and full-stack projects.
 
 ## Links
-- **Live Site:** https://maya-portfolio-flax.vercel.app/
+- **Live Site:** https://mayaelrifai.vercel.app/
 - **LinkedIn:** https://www.linkedin.com/in/maya-el-rifai-60a701406
 - **GitHub:** https://github.com/mayarifai25-afk
 - **Resume:** `./cv.pdf`
